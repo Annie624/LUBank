@@ -1,0 +1,2 @@
+Main-class: LUBank 
+Class-Path: anp426/ojdbc11.jar 
